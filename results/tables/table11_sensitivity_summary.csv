@@ -1,0 +1,7 @@
+variant,features kept,interaction hits (q<0.05),overlap with main,Ufiprazole,ID 2368 (S2 conjugate),Indole-3-propionic acid
+main analysis,3414,904,100%,yes,yes,yes
+blank_2x,3480,904,99%,yes,yes,yes
+blank_5x,3339,909,99%,yes,yes,yes
+impute_half_min,3414,881,94%,yes,yes,yes
+impute_tenth_min,3414,898,96%,yes,yes,yes
+reps_3,3358,906,99%,yes,yes,yes

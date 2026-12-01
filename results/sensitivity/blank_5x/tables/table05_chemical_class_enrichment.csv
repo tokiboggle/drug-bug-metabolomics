@@ -1,0 +1,45 @@
+Hit_Set,Chemical_Class,Hits_in_Class,Total_in_Class,Total_Hits,Background_Total,Fold_Enrichment,Odds_Ratio,p_value,Example_Compounds,q_value
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),"Fatty Acids, Oxylipins & Lipids",21,60,51,223,1.53,2.39,0.008596684296251576,NAE 16:4; Spectral Match to 9(10)-EpOME from NIST14; Linoleic acid; Linoleic acid,0.09456352725876734
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),N-Acyl Amino Acids,8,19,51,223,1.84,2.72,0.0413609241670439,Gly-C18:1; Oleyl sarcosine; Candidate 2-aminovaleric acid-C18:1 (delta mass:264.2456); N-Oleoyl-Phenylalanine,0.22748508291874145
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),Amino Acids & Linear Peptides,7,17,51,223,1.8,2.58,0.06388460384563341,Spectral Match to Leu-Val from NIST14; Spectral Match to Val-Leu from NIST14; Spectral Match to Phe-Pro from NIST14; Spectral Match to Phe-Pro from NIST14,0.23424354743398917
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),"Nucleosides, Purines & Amines",4,13,51,223,1.35,1.54,0.3426123360614181,guanine CollisionEnergy:102040; 2'-O-Methyladenosine; 2365-40-4; N6-Isopentenyladenosine,0.8858521527638645
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),Plant Polyphenols & Isoflavones (mGAM),4,14,51,223,1.25,1.38,0.4026600694381202,Vanillin; Daidzin; 578-74-5; Genistein [M+H]+,0.8858521527638645
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),Plasticizers & Background Contaminants,2,11,51,223,0.8,0.74,0.7622453629212699,"Spectral Match to Tris(2-butoxyethyl) phosphate from NIST14; ""2,4,6-Tri-tert-butylphenol""",1.0
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),Other Annotated Metabolites,3,17,51,223,0.77,0.71,0.7930582660687634,"Spectral Match to 2,4,7,9-Tetramethyl-5-decyne-4,7-diol from NIST14; Spectral Match to 3,5-Dimethyladamantan-1-amine from NIST14; Spectral Match to 2,4,7,9-Tetramethyl-5-decyne-4,7-diol from NIST14",1.0
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),Indoles & Tryptophan Derivatives,2,16,51,223,0.55,0.46,0.9178568427313869,Abrine; indole-3-propionic acid CollisionEnergy:205060,1.0
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),Bile Acids,0,5,51,223,0.0,0.0,1.0,,1.0
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),Cyclic Dipeptides (DKPs),0,37,51,223,0.0,0.0,1.0,,1.0
+Com20 Time-Decreasing (Bacterial Uptake/Depletion),Omeprazole & Benzimidazole Derivatives,0,12,51,223,0.0,0.0,1.0,,1.0
+Com20 Time-Increasing (Bacterial Production),Bile Acids,4,5,34,223,5.25,25.07,0.002058696081670466,Spectral Match to Cholic acid from NIST14; Spectral Match to Cholic acid from NIST14; Spectral Match to Cholic acid from NIST14; Choldienic acid putative,0.015903159980095394
+Com20 Time-Increasing (Bacterial Production),N-Acyl Amino Acids,8,19,34,223,2.76,4.98,0.002891483632744617,Candidate Histamine-C5:0 (delta mass:84.0578); Candidate Leucine-C4:0 (delta mass:70.0411); Candidate Phenylalanine-C4:0 (delta mass:70.0409); Leu-C6:0,0.015903159980095394
+Com20 Time-Increasing (Bacterial Production),Plant Polyphenols & Isoflavones (mGAM),5,14,34,223,2.34,3.45,0.044056918983441065,Daidzein; Glycitein; naringenin CollisionEnergy:102040; Genistein [M+H]+,0.16154203627261726
+Com20 Time-Increasing (Bacterial Production),"Fatty Acids, Oxylipins & Lipids",10,60,34,223,1.09,1.16,0.4325582871383514,Sphinganine (C17 base); LPE 13:0; PE 13:0; LPE 15:0,0.9963215345601786
+Com20 Time-Increasing (Bacterial Production),Indoles & Tryptophan Derivatives,3,16,34,223,1.23,1.31,0.45287342480008114,Tryptophol; Indole-3-acetic acid; Indole-3-propionic acid,0.9963215345601786
+Com20 Time-Increasing (Bacterial Production),"Nucleosides, Purines & Amines",2,13,34,223,1.01,1.01,0.6187025005132553,"N-Acetylhistamine; N6,N6-Dimethyladenosine",1.0
+Com20 Time-Increasing (Bacterial Production),Omeprazole & Benzimidazole Derivatives,1,12,34,223,0.55,0.49,0.8700262158453907,UFIPRAZOLE,1.0
+Com20 Time-Increasing (Bacterial Production),Other Annotated Metabolites,1,17,34,223,0.39,0.33,0.9465074401560858,B04A18,1.0
+Com20 Time-Increasing (Bacterial Production),Amino Acids & Linear Peptides,0,17,34,223,0.0,0.0,1.0,,1.0
+Com20 Time-Increasing (Bacterial Production),Cyclic Dipeptides (DKPs),0,37,34,223,0.0,0.0,1.0,,1.0
+Com20 Time-Increasing (Bacterial Production),Plasticizers & Background Contaminants,0,11,34,223,0.0,0.0,1.0,,1.0
+"Omeprazole-Enriched (q<0.05, log2FC>1)",Omeprazole & Benzimidazole Derivatives,11,12,21,223,9.73,221.1,3.0622939020415768e-12,Omeprazole 4-desmethylthioether; 37052-78-1; omeprazole; omeprazole,3.3685232922457346e-11
+"Omeprazole-Enriched (q<0.05, log2FC>1)",Indoles & Tryptophan Derivatives,3,16,21,223,1.99,2.42,0.1804475717843683,Abrine; N-Acetylserotonin; indole-3-propionic acid CollisionEnergy:205060,0.9924616448140255
+"Omeprazole-Enriched (q<0.05, log2FC>1)",Amino Acids & Linear Peptides,2,17,21,223,1.25,1.31,0.4918117447483577,Phenylalanine methyl ester; L-phenylalanine,1.0
+"Omeprazole-Enriched (q<0.05, log2FC>1)",Other Annotated Metabolites,1,17,21,223,0.62,0.58,0.8259244650519235,"ethyl 2,5-dioxo-1-phenyl-1,2,5,6,7,8-hexahydro-3-quinolinecarboxylate",1.0
+"Omeprazole-Enriched (q<0.05, log2FC>1)",Cyclic Dipeptides (DKPs),1,37,21,223,0.29,0.23,0.9818833097653149,"1,6-propano-3-ethylideno-1,4-piperazine-2,5-dione",1.0
+"Omeprazole-Enriched (q<0.05, log2FC>1)","Fatty Acids, Oxylipins & Lipids",1,60,21,223,0.18,0.12,0.9990470201816143,SPB 9:4;O2,1.0
+"Omeprazole-Enriched (q<0.05, log2FC>1)",Bile Acids,0,5,21,223,0.0,0.0,1.0,,1.0
+"Omeprazole-Enriched (q<0.05, log2FC>1)",N-Acyl Amino Acids,0,19,21,223,0.0,0.0,1.0,,1.0
+"Omeprazole-Enriched (q<0.05, log2FC>1)","Nucleosides, Purines & Amines",0,13,21,223,0.0,0.0,1.0,,1.0
+"Omeprazole-Enriched (q<0.05, log2FC>1)",Plant Polyphenols & Isoflavones (mGAM),0,14,21,223,0.0,0.0,1.0,,1.0
+"Omeprazole-Enriched (q<0.05, log2FC>1)",Plasticizers & Background Contaminants,0,11,21,223,0.0,0.0,1.0,,1.0
+Stable mGAM Medium Background,Cyclic Dipeptides (DKPs),32,37,50,223,3.86,59.73,9.440906498139935e-21,"Cyclo-prolylglycine; NCGC00380778-01_C9H14N2O3_(3S,8aS)-3-[(1R)-1-Hydroxyethyl]hexahydropyrrolo[1,2-a]pyrazine-1,4-dione; 1,6-propano-3-ethylideno-1,4-piperazine-2,5-dione; cyclo(L-Leu-L-4-hydroxy-Pro)",1.0384997147953928e-19
+Stable mGAM Medium Background,Indoles & Tryptophan Derivatives,4,16,50,223,1.11,1.17,0.501232384064628,D-Tryptophan; Spectral Match to Abrine from NIST14; INDOLE-3-ACETALDEHYDE - 20.0 eV; 86704-55-4,1.0
+Stable mGAM Medium Background,Amino Acids & Linear Peptides,4,17,50,223,1.05,1.07,0.5555640875176472,L-phenylalanine; Spectral Match to Leu-Gly from NIST14; N-Acetyltyramine; N-Phenethylacetamide,1.0
+Stable mGAM Medium Background,Other Annotated Metabolites,2,17,50,223,0.52,0.44,0.9289500495458423,Acetyl-Nornicotine; Methohexital,1.0
+Stable mGAM Medium Background,Plasticizers & Background Contaminants,1,11,50,223,0.41,0.33,0.9431098862868322,Dicyclohexylurea,1.0
+Stable mGAM Medium Background,Omeprazole & Benzimidazole Derivatives,1,12,50,223,0.37,0.3,0.9565273659361643,"3-(1H-1,3-benzodiazol-2-yl)-2,2-dimethylpropanoic acid",1.0
+Stable mGAM Medium Background,Plant Polyphenols & Isoflavones (mGAM),1,14,50,223,0.32,0.25,0.9747268098965378,"""3,4,5-Trimethoxyphenol CollisionEnergy:102040""",1.0
+Stable mGAM Medium Background,"Fatty Acids, Oxylipins & Lipids",5,60,50,223,0.37,0.24,0.9997590032160196,Spectral Match to 12(13)-Epoxy-9Z-octadecenoic acid from NIST14; Spectral Match to 12(13)-Epoxy-9Z-octadecenoic acid from NIST14; NCGC00381425-01!8-hydroxy-8-(3-octyloxiran-2-yl)octanoic acid [IIN-based on: CCMSLIB00000846585]; NCGC00381425-01!8-hydroxy-8-(3-octyloxiran-2-yl)octanoic acid [IIN-based on: CCMSLIB00000846585],1.0
+Stable mGAM Medium Background,Bile Acids,0,5,50,223,0.0,0.0,1.0,,1.0
+Stable mGAM Medium Background,N-Acyl Amino Acids,0,19,50,223,0.0,0.0,1.0,,1.0
+Stable mGAM Medium Background,"Nucleosides, Purines & Amines",0,13,50,223,0.0,0.0,1.0,,1.0
