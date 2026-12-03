@@ -1,0 +1,17 @@
+replicates,alpha,feature,smallest detectable fold change
+2,0.05,typical (50th),1.8
+2,0.05,noisy (90th),7.0
+2,0.001,typical (50th),2.7
+2,0.001,noisy (90th),31.4
+3,0.05,typical (50th),1.4
+3,0.05,noisy (90th),2.9
+3,0.001,typical (50th),1.9
+3,0.001,noisy (90th),9.8
+5,0.05,typical (50th),1.2
+5,0.05,noisy (90th),2.0
+5,0.001,typical (50th),1.5
+5,0.001,noisy (90th),3.9
+10,0.05,typical (50th),1.1
+10,0.05,noisy (90th),1.6
+10,0.001,typical (50th),1.2
+10,0.001,noisy (90th),2.1
