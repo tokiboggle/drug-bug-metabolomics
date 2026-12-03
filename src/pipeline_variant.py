@@ -46,7 +46,7 @@ warnings.filterwarnings("ignore", category=RuntimeWarning)
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
-OUT = ROOT / "results" / "sensitivity" / "blank_5x"
+OUT = ROOT / "results" / "sensitivity" / "keep_failed"
 PROC_DIR = OUT / "processed"
 TABLES_DIR = OUT / "tables"
 NET_DIR = OUT / "networks"
@@ -605,7 +605,7 @@ def main():
     mean_blank = X_raw[blank_files].mean(axis=1)
 
     pass_prevalence = rep_counts.max(axis=1) >= 2
-    pass_blank = tp_raw_means.max(axis=1) > 5.0 * mean_blank
+    pass_blank = tp_raw_means.max(axis=1) > 3.0 * mean_blank
     keep_mask = pass_prevalence & pass_blank
 
     # Document Pooled QC stats (diagnostic, NOT strict presence filter!)
