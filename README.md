@@ -89,3 +89,4 @@ jupyter notebook notebooks/
 | Magda |  | PCA, kinetic clustering, ML prioritization & statistics (`notebooks/02`, `fig03`–`fig06`) |
 | Caroline |  | Annotation audit, chemical-class enrichment & endogenous biology (`notebooks/03`, `fig07`) |
 | Irene |  | Multi-layer networks, hit zoom-in & measurement constraints (`notebooks/04`, `fig08`–`fig09`) |
+| Sarah | s262048 | Power & sensitivity analysis (`src/power_analysis.py`, `src/compare_variants.py`, `notebooks/05`, `fig10`–`fig11`) |
